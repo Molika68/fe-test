@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --border: oklch(0.9208 0.0029 255.5078);
+  --background: oklch(0.9911 0 0);
+
+  --foreground: oklch(0.1221 0 0);
+  --card: oklch(1.0000 0 0);
+  --card-foreground: oklch(0.1221 0 0);
+  --popover: oklch(1.0000 0 0);
+  --popover-foreground: oklch(0.1221 0 0);
+  --primary: oklch(0.6036 0.2039 257.4689);
+  --primary-foreground: oklch(1.0000 0 0);
+  --secondary: oklch(0.9745 0 0);
+  --secondary-foreground: oklch(0.6036 0.2039 257.4689);
+  --muted: oklch(0.9745 0 0);
+  --muted-foreground: oklch(0.5560 0 0);
+  --accent: oklch(0.9498 0 0);
+  --accent-foreground: oklch(0.6036 0.2039 257.4689);
+  --destructive: oklch(0.6498 0.1806 24.9016);
+  --destructive-foreground: oklch(1.0000 0 0);
+  --input: oklch(0.9498 0 0);
+  --ring: oklch(0.5990 0.1927 259.8113);
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+.dnd-sortable {
+  transition: transform 0.2s ease;
+}
+
+.dnd-sortable-ghost {
+  opacity: 0.5;
+}
+
+.panel-container {
+  display: flex;
+  overflow-x: auto;
+
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.panel-container::-webkit-scrollbar {
+  display: none;
+}
+
+.panel {
+  flex: 1 0 300px;
+  min-width: 300px;
+  border-right: 1px solid var(--border);
+  background: #fff;
+}
+
+@media (max-width: 768px) {
+  .panel {
+    min-width: 300px;
+  }
+}
+
+.sidebar-icon {
+  transition: opacity 0.2s ease;
+}
+
+.sidebar-icon:hover {
+  opacity: 1 !important;
+}
